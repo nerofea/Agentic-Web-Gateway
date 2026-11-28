@@ -1,0 +1,32 @@
+[
+  {
+    "id": "compute",
+    "platform": "Oloid",
+    "capability": "compute workload assessment",
+    "status": "planned"
+  },
+  {
+    "id": "specialists",
+    "platform": "Aztec Tribes",
+    "capability": "specialist discovery",
+    "status": "planned"
+  },
+  {
+    "id": "provenance",
+    "platform": "BTCNotar",
+    "capability": "asset provenance verification",
+    "status": "planned"
+  },
+  {
+    "id": "regulation",
+    "platform": "Ripple",
+    "capability": "regulatory intelligence",
+    "status": "planned"
+  },
+  {
+    "id": "settlement",
+    "platform": "NFN Wallet",
+    "capability": "payment authorization",
+    "status": "planned"
+  }
+]
